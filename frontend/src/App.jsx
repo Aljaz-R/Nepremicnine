@@ -123,7 +123,7 @@ export default function App() {
           <button
             className="px-3 py-1.5 text-sm rounded-full border hover:bg-gray-100"
             onClick={() => {
-              setQ(""); setCity(""); setType(""); setMinPrice(""); setMaxPrice(""); setMinBeds(0); setSort("relevant");
+              setQ(""); setCity(""); setType(""); setMinPrice(""); setMaxPrice(""); setMinBeds(0); setSort("relevant"); setPerPage(8);
             }}
             title="Ponastavi filtre"
           >
