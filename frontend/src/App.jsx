@@ -168,7 +168,7 @@ export default function App() {
           </div>
           <div>
             <label className="text-sm font-medium">Najmanj sob</label>
-            <input type="number" value={minBeds} min={0} onChange={(e) => setMinBeds(Number(e.target.value))} className="mt-1 w-full rounded-xl border px-3 py-2" />
+            <input type="number" value={minBeds} min={0} onChange={(e) => setMinBeds(Math.max(0, Number(e.target.value) || 0))} className="mt-1 w-full rounded-xl border px-3 py-2" />
           </div>
           <div>
             <label className="text-sm font-medium">Razvrsti</label>
