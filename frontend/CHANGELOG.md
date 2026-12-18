@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/Aljaz-R/Nepremicnine/compare/frontend-v1.0.0...frontend-v1.0.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* gumb Ponastavi ponastavi tudi število oglasov na stran ([#15](https://github.com/Aljaz-R/Nepremicnine/issues/15)) ([aa2fe0f](https://github.com/Aljaz-R/Nepremicnine/commit/aa2fe0ff840554f57e359b510ec125a1bec69ce0))
+
 ## 1.0.0 (2026-12-18)
 
 
