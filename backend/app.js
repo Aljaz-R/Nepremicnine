@@ -1,6 +1,7 @@
 // backend/app.js
 const express = require('express');
 const cors = require('cors');
+const { version } = require('./package.json');
 
 const app = express();
 app.use(cors());
@@ -24,6 +25,11 @@ const listings = [
 
 app.get('/', (req, res) => {
   res.send('Backend za nepremicnine deluje');
+});
+
+// različica backenda (posodablja jo release-please)
+app.get('/api/version', (req, res) => {
+  res.json({ version });
 });
 
 app.get('/api/nepremicnine', (req, res) => {
