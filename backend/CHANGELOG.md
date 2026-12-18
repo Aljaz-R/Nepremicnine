@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/Aljaz-R/Nepremicnine/compare/backend-v1.2.1...backend-v1.3.0) (2026-12-18)
+
+
+### Features
+
+* razvrščanje rezultatov v API s parametrom sort ([#17](https://github.com/Aljaz-R/Nepremicnine/issues/17)) ([5588bca](https://github.com/Aljaz-R/Nepremicnine/commit/5588bca359762388cf1b61204185974d5612e223))
+
 ## [1.2.1](https://github.com/Aljaz-R/Nepremicnine/compare/backend-v1.2.0...backend-v1.2.1) (2026-12-18)
 
 
