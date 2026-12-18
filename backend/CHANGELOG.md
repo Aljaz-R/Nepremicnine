@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/Aljaz-R/Nepremicnine/compare/backend-v1.2.0...backend-v1.2.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* filter po tipu ne razlikuje velikih in malih črk ([#14](https://github.com/Aljaz-R/Nepremicnine/issues/14)) ([81c91fd](https://github.com/Aljaz-R/Nepremicnine/commit/81c91fd2c7ffcee2697a48dfaa10745f686e9eee))
+
 ## [1.2.0](https://github.com/Aljaz-R/Nepremicnine/compare/backend-v1.1.0...backend-v1.2.0) (2026-12-18)
 
 
