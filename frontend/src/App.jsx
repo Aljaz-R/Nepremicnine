@@ -213,6 +213,9 @@ export default function App() {
                   <h3 className="font-semibold leading-tight line-clamp-2">{x.title}</h3>
                   <div className="text-sm text-gray-600">{x.city} · {x.type}</div>
                   <div className="font-bold">{CURRENCY.format(x.price)}</div>
+                  {x.size > 0 && (
+                    <div className="text-xs text-gray-500" data-testid="price-per-m2">{CURRENCY.format(Math.round(x.price / x.size))} / m²</div>
+                  )}
                   <div className="flex items-center gap-3 text-sm text-gray-700">
                     <span>🛏 {x.beds}</span><span>🛁 {x.baths}</span><span>📐 {x.size} m²</span>
                   </div>
