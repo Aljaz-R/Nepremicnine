@@ -41,7 +41,8 @@ app.get('/api/nepremicnine', (req, res) => {
     result = result.filter((x) => x.city.toLowerCase() === wanted);
   }
   if (type) {
-    result = result.filter((x) => x.type === type);
+    const wantedType = String(type).toLowerCase();
+    result = result.filter((x) => x.type.toLowerCase() === wantedType);
   }
   if (minPrice) {
     const v = Number(minPrice);
