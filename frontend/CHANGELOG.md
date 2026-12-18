@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/Aljaz-R/Nepremicnine/compare/frontend-v1.0.1...frontend-v1.1.0) (2026-12-18)
+
+
+### Features
+
+* filter po najmanjši površini ([#18](https://github.com/Aljaz-R/Nepremicnine/issues/18)) ([3c96731](https://github.com/Aljaz-R/Nepremicnine/commit/3c967319fbd9b09ef11aa8f661f249841981a07b))
+
 ## [1.0.1](https://github.com/Aljaz-R/Nepremicnine/compare/frontend-v1.0.0...frontend-v1.0.1) (2026-12-18)
 
 
