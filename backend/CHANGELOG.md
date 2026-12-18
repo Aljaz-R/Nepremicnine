@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/Aljaz-R/Nepremicnine/compare/backend-v1.3.0...backend-v2.0.0) (2026-12-18)
+
+
+### ⚠ BREAKING CHANGES
+
+* napake API vračajo polje error namesto message ([#20](https://github.com/Aljaz-R/Nepremicnine/issues/20))
+
+### Features
+
+* napake API vračajo polje error namesto message ([#20](https://github.com/Aljaz-R/Nepremicnine/issues/20)) ([09acd49](https://github.com/Aljaz-R/Nepremicnine/commit/09acd4906b204833db1c5e37e77a8105ffcc8d5e))
+
 ## [1.3.0](https://github.com/Aljaz-R/Nepremicnine/compare/backend-v1.2.1...backend-v1.3.0) (2026-12-18)
 
 

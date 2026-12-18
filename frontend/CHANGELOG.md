@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/Aljaz-R/Nepremicnine/compare/frontend-v1.1.0...frontend-v1.1.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* polje Najmanj sob ne sprejme negativne vrednosti ([#21](https://github.com/Aljaz-R/Nepremicnine/issues/21)) ([80ff360](https://github.com/Aljaz-R/Nepremicnine/commit/80ff3607f8f0751509c11b9d0cd0256e69f979f6))
+
 ## [1.1.0](https://github.com/Aljaz-R/Nepremicnine/compare/frontend-v1.0.1...frontend-v1.1.0) (2026-12-18)
 
 
