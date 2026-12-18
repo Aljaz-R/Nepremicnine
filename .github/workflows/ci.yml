@@ -25,7 +25,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Cache node_modules (frontend)
-        uses: actions/cache@v3
+        uses: actions/cache@v4
         with:
           path: frontend/node_modules
           key: ${{ runner.os }}-frontend-node-${{ hashFiles('frontend/package-lock.json') }}
@@ -53,7 +53,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Cache node_modules (backend)
-        uses: actions/cache@v3
+        uses: actions/cache@v4
         with:
           path: backend/node_modules
           key: ${{ runner.os }}-backend-node-${{ hashFiles('backend/package-lock.json') }}
@@ -82,14 +82,14 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Cache node_modules (frontend)
-        uses: actions/cache@v3
+        uses: actions/cache@v4
         with:
           path: frontend/node_modules
           key: ${{ runner.os }}-frontend-node-${{ hashFiles('frontend/package-lock.json') }}
           restore-keys: ${{ runner.os }}-frontend-node-
 
       - name: Cache node_modules (backend)
-        uses: actions/cache@v3
+        uses: actions/cache@v4
         with:
           path: backend/node_modules
           key: ${{ runner.os }}-backend-node-${{ hashFiles('backend/package-lock.json') }}
