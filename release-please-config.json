@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "bootstrap-sha": "1532c24af910e0fbf234305aade10421e904e4fd",
+  "include-component-in-tag": true,
+  "separate-pull-requests": false,
+  "packages": {
+    "frontend": {
+      "release-type": "node",
+      "component": "frontend",
+      "changelog-path": "CHANGELOG.md"
+    },
+    "backend": {
+      "release-type": "node",
+      "component": "backend",
+      "changelog-path": "CHANGELOG.md"
+    }
+  }
+}
