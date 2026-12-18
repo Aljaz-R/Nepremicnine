@@ -57,6 +57,11 @@ app.get('/api/nepremicnine', (req, res) => {
     result = result.filter((x) => x.beds >= v);
   }
 
+  const { sort } = req.query;
+  if (sort === 'price-asc') result.sort((a, b) => a.price - b.price);
+  else if (sort === 'price-desc') result.sort((a, b) => b.price - a.price);
+  else if (sort === 'size-desc') result.sort((a, b) => b.size - a.size);
+
   res.json(result);
 });
 
