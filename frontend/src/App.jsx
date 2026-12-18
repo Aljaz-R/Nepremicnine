@@ -55,6 +55,7 @@ export default function App() {
   const [minPrice, setMinPrice] = useState("");
   const [maxPrice, setMaxPrice] = useState("");
   const [minBeds, setMinBeds] = useState(0);
+  const [minSize, setMinSize] = useState("");
   const [sort, setSort] = useState("relevant");
   const [page, setPage] = useState(1);
   const [perPage, setPerPage] = useState(8);
@@ -78,6 +79,7 @@ export default function App() {
       if (minPrice && x.price < Number(minPrice)) return false;
       if (maxPrice && x.price > Number(maxPrice)) return false;
       if (minBeds && x.beds < Number(minBeds)) return false;
+      if (minSize && x.size < Number(minSize)) return false;
       return true;
     });
     if (sort === "price-asc") r.sort((a, b) => a.price - b.price);
@@ -85,7 +87,7 @@ export default function App() {
     else if (sort === "size-desc") r.sort((a, b) => b.size - a.size);
     else if (sort === "beds-desc") r.sort((a, b) => b.beds - a.beds);
     return r;
-  }, [items, q, city, type, minPrice, maxPrice, minBeds, sort]);
+  }, [items, q, city, type, minPrice, maxPrice, minBeds, minSize, sort]);
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
   const pageItems = filtered.slice((page - 1) * perPage, page * perPage);
@@ -177,6 +179,10 @@ export default function App() {
               <option value="size-desc">Površina ↓</option>
               <option value="beds-desc">Št. sob ↓</option>
             </select>
+          </div>
+          <div>
+            <label className="text-sm font-medium" htmlFor="min-size">Najmanj m²</label>
+            <input id="min-size" type="number" value={minSize} min={0} onChange={(e) => setMinSize(e.target.value)} className="mt-1 w-full rounded-xl border px-3 py-2" />
           </div>
           <div>
             <label className="text-sm font-medium">Na stran</label>
