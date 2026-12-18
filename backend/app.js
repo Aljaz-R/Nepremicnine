@@ -55,7 +55,7 @@ app.get('/api/nepremicnine', (req, res) => {
 app.get('/api/nepremicnine/:id', (req, res) => {
   const item = listings.find((x) => x.id === req.params.id);
   if (!item) {
-    return res.status(404).json({ message: 'Not found' });
+    return res.status(404).json({ error: 'not_found', id: req.params.id });
   }
   res.json(item);
 });
