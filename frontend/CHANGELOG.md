@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/Aljaz-R/Nepremicnine/compare/frontend-v1.1.1...frontend-v1.1.2) (2026-12-20)
+
+
+### Bug Fixes
+
+* iskanje ignorira presledke na začetku in koncu ([#29](https://github.com/Aljaz-R/Nepremicnine/issues/29)) ([42a0661](https://github.com/Aljaz-R/Nepremicnine/commit/42a06616db9061ae7762c95a319d12556bfae0e7))
+
 ## [1.1.1](https://github.com/Aljaz-R/Nepremicnine/compare/frontend-v1.1.0...frontend-v1.1.1) (2026-12-18)
 
 
