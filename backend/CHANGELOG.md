@@ -1,5 +1,17 @@
 # Changelog
 
+## [3.0.0](https://github.com/Aljaz-R/Nepremicnine/compare/backend-v2.0.0...backend-v3.0.0) (2026-12-20)
+
+
+### ⚠ BREAKING CHANGES
+
+* /api/version vrača tudi ime storitve ([#30](https://github.com/Aljaz-R/Nepremicnine/issues/30))
+
+### Features
+
+* /api/version vrača tudi ime storitve ([#30](https://github.com/Aljaz-R/Nepremicnine/issues/30)) ([51358cf](https://github.com/Aljaz-R/Nepremicnine/commit/51358cf87c1279f3426e35d832382baa42e34285))
+* omjeitev št rezultatov ([#28](https://github.com/Aljaz-R/Nepremicnine/issues/28)) ([5ebc856](https://github.com/Aljaz-R/Nepremicnine/commit/5ebc856746481f4c22831dc4b2103a74ed095b7b))
+
 ## [2.0.0](https://github.com/Aljaz-R/Nepremicnine/compare/backend-v1.3.0...backend-v2.0.0) (2026-12-18)
 
 
