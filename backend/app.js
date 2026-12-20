@@ -62,6 +62,9 @@ app.get('/api/nepremicnine', (req, res) => {
   else if (sort === 'price-desc') result.sort((a, b) => b.price - a.price);
   else if (sort === 'size-desc') result.sort((a, b) => b.size - a.size);
 
+  const limit = Number(req.query.limit);
+  if (Number.isInteger(limit) && limit > 0) result = result.slice(0, limit);
+
   res.json(result);
 });
 
