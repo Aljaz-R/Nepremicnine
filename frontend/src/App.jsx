@@ -73,7 +73,8 @@ export default function App() {
 
   const filtered = useMemo(() => {
     let r = items.filter((x) => {
-      if (q && !(x.title + " " + x.description).toLowerCase().includes(q.toLowerCase())) return false;
+      const needle = q.trim().toLowerCase();
+      if (needle && !(x.title + " " + x.description).toLowerCase().includes(needle)) return false;
       if (city && x.city !== city) return false;
       if (type && x.type !== type) return false;
       if (minPrice && x.price < Number(minPrice)) return false;
