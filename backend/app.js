@@ -29,7 +29,7 @@ app.get('/', (req, res) => {
 
 // različica backenda (posodablja jo release-please)
 app.get('/api/version', (req, res) => {
-  res.json({ version });
+  res.json({ service: 'backend', version });
 });
 
 app.get('/api/nepremicnine', (req, res) => {
