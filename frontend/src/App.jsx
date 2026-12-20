@@ -121,6 +121,7 @@ export default function App() {
       <header className="sticky top-0 z-10 bg-white/80 backdrop-blur border-b">
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center gap-3">
           <div className="text-xl font-bold tracking-tight">Nepremičnine</div>
+          <span className="text-sm text-gray-600" data-testid="fav-count">♥ {favIds.length}</span>
           <button onClick={openCreate} className="ml-auto px-3 py-1.5 text-sm rounded-full border hover:bg-gray-100">Dodaj oglas</button>
           <button
             className="px-3 py-1.5 text-sm rounded-full border hover:bg-gray-100"
