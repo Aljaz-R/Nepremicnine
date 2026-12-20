@@ -44,11 +44,11 @@ app.get('/api/nepremicnine', (req, res) => {
     const wantedType = String(type).toLowerCase();
     result = result.filter((x) => x.type.toLowerCase() === wantedType);
   }
-  if (minPrice) {
+  if (minPrice && !Number.isNaN(Number(minPrice))) {
     const v = Number(minPrice);
     result = result.filter((x) => x.price >= v);
   }
-  if (maxPrice) {
+  if (maxPrice && !Number.isNaN(Number(maxPrice))) {
     const v = Number(maxPrice);
     result = result.filter((x) => x.price <= v);
   }
