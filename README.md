@@ -20,6 +20,14 @@ npm ci
 npm run dev
 ```
 
+## API
+
+| Endpoint | Opis |
+| --- | --- |
+| `GET /api/nepremicnine` | seznam oglasov; filtri `city`, `type`, `minPrice`, `maxPrice`, `minBeds`, razvrščanje `sort` |
+| `GET /api/nepremicnine/:id` | en oglas; 404 vrne `{ "error": "not_found", "id": "..." }` |
+| `GET /api/version` | različica backenda |
+
 ## Testi
 
 ```bash
